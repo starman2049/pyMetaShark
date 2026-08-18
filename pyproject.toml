@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyMetaShark"
+version = "0.1.0"
+description = "Python-based Metadata Inspector - Wireshark for Metadata"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "PyQt6>=6.6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-qt>=4.4.0",
+]
+
+[project.scripts]
+pymetashark = "main:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
